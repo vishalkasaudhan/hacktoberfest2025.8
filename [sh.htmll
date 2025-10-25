@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Bookstore</title>
+</head>
+
+<!-- Define the overall layout with three horizontal sections -->
+<frameset rows="20%, 60%, 20%">
+  
+  <!-- Top Frame: Logo and College Name -->
+  <frame name="topFrame" srcdoc="
+    <html>
+      <body style='text-align:center; background-color:#f0f0f0;'>
+        <h1>📚 Online Bookstore</h1>
+        <h2>XYZ College of Engineering</h2>
+      </body>
+    </html>
+  " scrolling="no" noresize>
+
+  <!-- Middle Frame: Split into Navigation (left) and Content (right) -->
+  <frameset cols="30%, 70%">
+    
+    <!-- Left Frame: Navigation and Department Links -->
+    <frame name="leftFrame" srcdoc="
+      <html>
+        <body style='font-family:sans-serif; background-color:#e8f4fc;'>
+          <h3>🔗 Navigation</h3>
+          <ul>
+            <li><a href='homepage.html' target='rightFrame'>Homepage</a></li>
+            <li><a href='login.html' target='rightFrame'>Login</a></li>
+            <li><a href='registration.html' target='rightFrame'>Registration</a></li>
+            <li><a href='catalogue.html' target='rightFrame'>Catalogue</a></li>
+            <li><a href='cart.html' target='rightFrame'>Cart</a></li>
+          </ul>
+          <h3>📘 Departments</h3>
+          <ul>
+            <li><a href='cse.html' target='bottomFrame'>CSE</a></li>
+            <li><a href='ece.html' target='bottomFrame'>ECE</a></li>
+            <li><a href='eee.html' target='bottomFrame'>EEE</a></li>
+            <li><a href='civil.html' target='bottomFrame'>CIVIL</a></li>
+          </ul>
+        </body>
+      </html>
+    " scrolling="auto">
+
+    <!-- Right Frame: Main Content Area -->
+    <frame name="rightFrame" srcdoc="
+      <html>
+        <body style='font-family:sans-serif; background-color:#fffbe6;'>
+          <h2>Welcome to the Online Bookstore</h2>
+          <p>This website allows students to browse and purchase books by department.</p>
+        </body>
+      </html>
+    " scrolling="auto">
+  </frameset>
+
+  <!-- Bottom Frame: Department Catalogue -->
+  <frame name="bottomFrame" srcdoc="
+    <html>
+      <body style='font-family:sans-serif; background-color:#f9f9f9;'>
+        <p>Select a department to view its catalogue.</p>
+      </body>
+    </html>
+  " scrolling="no" noresize>
+
+</frameset>
+</html>
